@@ -1,0 +1,50 @@
+Arrays;What is an array in Java?;A collection of different data types;A collection of elements of the same type;A loop structure;A conditional statement;B
+Arrays;What is the index of the first element in an array?;1;-1;0;10;C
+Arrays;Which symbol is used to declare an array in Java?;();{};[];<>;C
+Arrays;Which of the following correctly declares an integer array?;int arr[];array int arr;arr int[];int (arr);A
+Arrays;What will be the length of the following array? int arr[] = new int[5];;4;5;6;10;B
+Arrays;Which method/property is used to get the length of an array?;length();size();length;getLength();C
+Arrays;Which loop is commonly used to access array elements?;while loop;for loop;do-while loop;All of the above;D
+Arrays;What happens if you access an index outside the array size?;Program stops;ArrayIndexOutOfBoundsException occurs;Compiler error;Nothing happens;B
+Arrays;Which keyword is used to create an array object?;create;new;make;array;B
+Arrays;Arrays in Java are stored in:;Stack memory;Heap memory;CPU register;Disk memory;B
+Loops;What is the purpose of loops in programming?;To store data;To repeat a set of instructions;To declare variables;To define classes;B
+Loops;Which loop checks the condition before executing the body?;do-while loop;for loop;while loop;Both B and C;D
+Loops;Which loop executes at least once even if the condition is false?;while loop;do-while loop;for loop;switch statement;B
+Loops;Which keyword is used to exit a loop?;stop;break;end;continue;B
+Loops;Which keyword skips the current iteration and moves to the next one?;break;skip;continue;pass;C
+Loops;Which loop is commonly used when the number of iterations is known?;while loop;do-while loop;for loop;switch loop;C
+Loops;Which of the following is a valid loop structure in Java?;for;while;do-while;All of the above;D
+Loops;An infinite loop occurs when:;Condition never becomes false;Condition becomes false;Loop runs once;Program ends;A
+Loops;Which loop is best for menu-driven programs?;if loop;while loop;switch loop;class loop;B
+Loops;Which statement is used to repeat a block of code?;condition;loop;variable;object;B
+Conditional Statements;Conditional statements are used to:;Store data;Make decisions in a program;Repeat instructions;Declare variables;B
+Conditional Statements;Which keyword is used for decision making?;loop;if;class;new;B
+Conditional Statements;Which statement provides multiple conditions?;if statement;if-else statement;else-if ladder;loop statement;C
+Conditional Statements;Which statement is used to select one option from many choices?;if;switch;loop;array;B
+Conditional Statements;What symbol is used for equality comparison?;=;==;!=;<>;B
+Conditional Statements;Which operator represents “not equal to”?;==;!=;>=;<=;B
+Conditional Statements;Which logical operator means “AND”?;&&;||;!;==;A
+Conditional Statements;Which logical operator means “OR”?;&&;||;!;==;B
+Conditional Statements;Which block executes when the condition in an if statement is false?;if block;else block;loop block;array block;B
+Conditional Statements;Which statement structure is correct?;if(condition){ };if condition;if{};condition if;A
+Functions / Methods;What is a function (method) in Java?;A variable;A block of code that performs a specific task;A loop structure;An array element;B
+Functions / Methods;Which keyword is used to define a method in Java?;function;method;void or return type;define;C
+Functions / Methods;Which of the following is a correct method declaration?;void display();display void();method display();function display();A
+Functions / Methods;Which keyword is used to return a value from a method?;break;continue;return;exit;C
+Functions / Methods;What is the purpose of methods in programming?;To repeat code;To store data;To organize code into reusable blocks;To declare arrays;C
+Functions / Methods;What is the name of the method that starts execution of a Java program?;run();start();main();begin();C
+Functions / Methods;Which of the following is the correct main method signature?;public static void main(String args[]);main();void main;public main();A
+Functions / Methods;What are parameters in a method?;Variables passed to a method;Loop conditions;Array elements;Output values;A
+Functions / Methods;A method that does not return any value uses which keyword?;null;void;empty;static;B
+Functions / Methods;What is the process of calling a method called?;Method declaration;Method execution;Method invocation;Method storage;C
+Object-Oriented Programming Basics;What does OOP stand for?;Object-Oriented Programming;Object Operating Program;Operational Object Programming;Organized Object Program;A
+Object-Oriented Programming Basics;Which concept allows objects to have properties and behavior?;Looping;Encapsulation;Compilation;Iteration;B
+Object-Oriented Programming Basics;What is a class in Java?;A variable;A blueprint for creating objects;A loop structure;A conditional statement;B
+Object-Oriented Programming Basics;An object is:;A function;An instance of a class;A loop;A compiler;B
+Object-Oriented Programming Basics;Which keyword is used to create an object in Java?;create;object;new;make;C
+Object-Oriented Programming Basics;Which of the following is an example of encapsulation?;Storing data and methods in one class;Repeating a loop;Writing conditional statements;Declaring arrays;A
+Object-Oriented Programming Basics;Inheritance allows a class to:;Repeat code;Use properties and methods of another class;Store arrays;Perform loops;B
+Object-Oriented Programming Basics;Which keyword is used for inheritance in Java?;inherit;extend;extends;implement;C
+Object-Oriented Programming Basics;Polymorphism means:;Many variables;Many forms of a method or object;Many loops;Many classes;B
+Object-Oriented Programming Basics;Which concept hides internal implementation details?;Encapsulation;Looping;Iteration;Compilation;A
